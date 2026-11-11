@@ -1,5 +1,7 @@
 This is our starting point for the project. The [repository](https://github.com/amounderness/agile-professional-project) holds the code. Open Team Planning from the repo’s Projects tab once you have access.
 
+**Read next** · [Product Requirements](https://github.com/amounderness/agile-professional-project/wiki/Product-Requirements) · [Build Plan](https://github.com/amounderness/agile-professional-project/wiki/Build-Plan)
+
 ## Vision and goal
 
 **Vision.** Make university support easier to find. Start with Disability and Inclusive Support, including STAR, and Mental Health and Wellbeing.

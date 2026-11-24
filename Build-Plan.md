@@ -101,7 +101,7 @@ Agree how to judge correctness before scoring. Record correct out of total for e
 
 Our internal checkpoint is **9 December**. We aim to have something to demonstrate, a chosen development direction, clear next contributions and current documentation.
 
-Before the assessed presentation, try the product on the university network and record a working backup video. Team submission is **17 March 2027 at 4 pm UK time**, followed by the assessed lab demonstration in the week beginning **22 March**.
+Before the assessed presentation, try the product on the university network and record a working backup video. Team submission is **17 March 2027 at 4 pm / 16:00**, followed by the assessed lab demonstration in the week beginning **22 March**.
 
 ## Keeping the plan current
 

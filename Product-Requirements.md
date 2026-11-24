@@ -51,7 +51,7 @@ R1, R4 and R5 are covered on brief pages 5-6. R2 and R3 are covered on pages 4 a
 | **D3** | Compare the assistant with keyword-only search returning its best matching passage. Use the tutor’s questions and expected answers, plus team-written questions. | Run both systems on the same questions and saved pages. Record expected answers, results and correct out of total. Include the comparison in the presentation. |
 | **D4** | Acknowledge and explain AI assistance during development. Explain which model the product uses and how. Write the individual report without AI-generated writing. | Keep a record of the tools, uses and reasons. Check that the product’s model and use of saved evidence are explained. |
 | **D5** | Make the assessed demonstration work on the university network and record a backup video before presentation week. | Have a teammate follow the setup instructions, test the demonstration on the network and check that the video plays. |
-| **D6** | Submit the team presentation and artefact files by **17 March 2027 at 4 pm UK time**. Present in the scheduled lab in the week beginning **22 March**. | Verify the Blackboard submission and rehearse the 15-20 minute presentation, including the product, design choices, evaluation, agile practice and lessons learned. |
+| **D6** | Submit the team presentation and artefact files by **17 March 2027 at 4 pm / 16:00**. Present in the scheduled lab in the week beginning **22 March**. | Verify the Blackboard submission and rehearse the 15-20 minute presentation, including the product, design choices, evaluation, agile practice and lessons learned. |
 
 D1 is covered on brief pages 4-5, D2 on pages 5-6, D3 on page 6, D4 on pages 11-12, D5 on pages 5 and 7, and D6 on pages 1, 3 and 7.
 

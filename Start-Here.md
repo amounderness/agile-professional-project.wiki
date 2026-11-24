@@ -54,9 +54,9 @@ The **4-17 January** exam period could provide an optional work window if the te
 
 ## Checkpoints
 
-**9 December - internal team review.** We’re aiming to have something we can demonstrate, a clear direction for development, agreed contributions and current project records. The tutor encourages us to have a prototype before Christmas.
+**9 December - internal team review.** We’re aiming to have something we can demonstrate, a clear direction for development, agreed contributions and current project records. The tutor/John encourages us to have a prototype before Christmas.
 
-**17 March 2027 at 4 pm UK time - team submission.** Submit the presentation and artefact files through Blackboard.
+**17 March 2027 at 4 pm / 16:00 - team submission.** Submit the presentation and artefact files through Blackboard.
 
 **Week beginning 22 March - assessed demonstration.** Demonstrate the product in the scheduled lab.
 

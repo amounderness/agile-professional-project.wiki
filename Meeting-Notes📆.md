@@ -41,8 +41,7 @@ Sit down Meeting
 Stand Up Meeting 
 
 * Document our user needs 
-* Discuss prototyping individually
-* 
+* Decided on prototyping individually using disability and inclusive support. This will help the final outcome, making sure everyone has some sort of experience. 
 
 
 

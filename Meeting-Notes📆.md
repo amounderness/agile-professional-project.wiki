@@ -36,8 +36,7 @@ Sit down Meeting
 
 # 25|11 Week 7 
 
-**Meeting Type**
-
+**Meeting Type:**
 Stand Up Meeting 
 
 * Document our user needs 
@@ -51,13 +50,12 @@ Stand Up Meeting
 
 ## Reusable meeting notes template
 
-Copy this for the next meeting and add the completed entry above this template. Link actions to their issues rather than copying the whole task into the log.
+Copy this for the next meeting and add the completed entry above this template. Link actions to their issues in the project planner.
 
 ```markdown
 ## DD/MM/YYYY - Meeting title
 
 **Type:** Stand-up / team meeting / sprint review and planning
-**Present:**
 **Notes by:**
 **Sprint:**
 
@@ -73,6 +71,9 @@ Copy this for the next meeting and add the completed entry above this template. 
 - Feedback or questions to follow up:
 
 ### Actions
+- [ ] Action - owner - target date - issue link
+- [ ] Action - owner - target date - issue link
+- [ ] Action - owner - target date - issue link
 - [ ] Action - owner - target date - issue link
 
 ### Next check-in

@@ -2,7 +2,7 @@ We’re building a small Python assistant to help students find university suppo
 
 The [repository](https://github.com/amounderness/agile-professional-project) holds the code and saved pages. Open Team Planning from the repo’s Projects tab to see the current tasks.
 
-**Read next** · [Product Requirements](https://github.com/amounderness/agile-professional-project/wiki/Product-Requirements) · [Build Plan](https://github.com/amounderness/agile-professional-project/wiki/Build-Plan)
+**Read next** · [Product Requirements](https://github.com/amounderness/agile-professional-project/wiki/Product-Requirements) · [Build Plan](https://github.com/amounderness/agile-professional-project/wiki/Build-Plan) · [User Stories, Personas and Scenarios](https://github.com/amounderness/agile-professional-project/wiki/User-Stories,-Personas-and-Scenarios)
 
 ## Vision and goal
 

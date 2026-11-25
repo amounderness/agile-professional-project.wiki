@@ -45,3 +45,36 @@ Stand Up Meeting
 
 
 
+
+
+---
+
+## Reusable meeting notes template
+
+Copy this for the next meeting and add the completed entry above this template. Link actions to their issues rather than copying the whole task into the log.
+
+```markdown
+## DD/MM/YYYY - Meeting title
+
+**Type:** Stand-up / team meeting / sprint review and planning
+**Present:**
+**Notes by:**
+**Sprint:**
+
+### Quick stand-up
+- Keenan: progress / next step / any blocker
+- Scott: progress / next step / any blocker
+- Adeen: progress / next step / any blocker
+- Yasmin: progress / next step / any blocker
+
+### Discussion, decisions and tutor feedback
+- What we looked at or demonstrated:
+- What we agreed and why:
+- Feedback or questions to follow up:
+
+### Actions
+- [ ] Action - owner - target date - issue link
+
+### Next check-in
+- Date and anything to bring:
+```

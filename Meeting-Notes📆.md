@@ -12,7 +12,15 @@ Stand up meeting
 * MOSCOW Analysis
 * User Stories
 
-# 11|11 Week 3
+# 21|10 Week 2
+
+
+# 28|10 Week 3
+
+# 04|10 Week 4
+
+
+# 11|11 Week 5
 
 **Meeting Type:**
 Sit down Meeting
@@ -23,4 +31,18 @@ Sit down Meeting
 * Snapshot of web pages.
 * Aiming to have a simple prototype by Christmas break. 
 * Breaking down the product requirements into separate roles for each person.
+
+# 18|11 Week 6 (Interview Week)
+
+# 25|11 Week 7 
+
+**Meeting Type**
+
+Stand Up Meeting 
+
+* Document our user needs 
+* Discuss prototyping individually
+* 
+
+
 
